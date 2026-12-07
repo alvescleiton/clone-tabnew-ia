@@ -54,7 +54,7 @@ export default function Page() {
   return (
     <main style={mainStyle}>
       <Confetti />
-      <h1>🚧 Em Construção 🚧</h1>
+      <h1>🚧 Página quebrada de propósito 🚧</h1>
       <p style={descriptionStyle}>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
